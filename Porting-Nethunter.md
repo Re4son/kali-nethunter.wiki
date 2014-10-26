@@ -46,12 +46,4 @@ make
 ```
 We wiped any previous .config files and kernels and used the default configuration file located in arch/arm/configs/lk_defconfig.  Using "make lk_defconfig" will write the configuration file to .config in the kernel folder.  Assuming all goes well, the kernel will be built into a file called arch/arm/boot/zImage.  Congratulations, you just built a kernel!
 
-But that's not enough.  We need to add patches and enable extra hardware devices.  So let's start over in the kernel folder:
-
-```
-make clean
-make lk_defconfig
-make menuconfig
-```
-
-We are now presented with options to modify the kernel.
+But that's not enough.  We need to add patches and enable extra hardware devices.  So let's start over in the kernel folder.
