@@ -80,7 +80,7 @@ Still in "Networking Support" > Bluetooth subsystem Support > Bluetooth Device D
 
 ![RTL-SDR](http://i.imgur.com/KPFo66j.png)
 
-### Save
+# Save and Rebuild
 
 ![http://i.imgur.com/fwqE6m8.png](http://i.imgur.com/fwqE6m8.png)
 
