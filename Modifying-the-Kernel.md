@@ -1,5 +1,3 @@
-## Modifying the Kernel
-
 We will continue from the [previous page](https://github.com/offensive-security/kali-nethunter/wiki/Porting-Nethunter) and work on the Glaxy Note 3 kernel as an example.  The idea stays the same though, replace the defconfig with one that is used by your kernel.
 
 Let's start fresh:
