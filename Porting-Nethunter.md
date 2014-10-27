@@ -46,6 +46,6 @@ make clean
 make msm8974_sec_defconfig
 make
 ```
-We wiped any previous .config files and kernels and used the default configuration file located in arch/arm/configs/msm8974_sec_defconfig.  Using "make msm8974_sec_defconfig" will write the configuration file to .config in the kernel folder.  Assuming all goes well, the kernel will be built into a file called arch/arm/boot/zImage.  Congratulations, you just built a kernel!
+We wiped any previous .config files and kernels and used the default configuration file located in arch/arm/configs/msm8974_sec_defconfig.  Using "make msm8974_sec_defconfig" will write the configuration file to .config in the kernel folder.  You may run into an error like I did.  The error I ran into complained about touch wake, which was something not needed and can easily be removed.
 
-But that's not enough.  We need to add patches and enable extra hardware devices.  So let's start over in the kernel folder.
+I will show you how in [modifying the kernel](https://github.com/offensive-security/kali-nethunter/wiki/Modifying-the-Kernel).
