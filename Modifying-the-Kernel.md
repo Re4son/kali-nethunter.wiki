@@ -10,6 +10,18 @@ make msm8974_sec_defconfig
 make menuconfig
 ```
 
+# Patching
+
+By default we use mac80211 injection patch.  You can apply it like this:
+
+```
+wget http://patches.aircrack-ng.org/mac80211.compat08082009.wl_frag+ack_v1.patch
+patch -p1 < mac80211.compat08082009.wl_frag+ack_v1.patch
+```
+
+Other patches are [HID patches for keyboard support](https://github.com/pelya/android-keyboard-gadget) and CDROM patch.
+
+# Configure Builds
 We are now presented with options to modify the kernel.  Since I ran into the Touch Wake problem, I will show how easily it was to remove it. This is what the error looked like:
 
 $ /note3/drivers/misc/touch_wake.c:539: undefined reference to `register_power_suspend'
@@ -92,3 +104,5 @@ make clean
 make kali_defconfig
 make # or if you want to modify make menuconfig
 ```
+
+You should be a proud owner of a new kernel in arch/arm/boot/zImage or arch/arm/boot/zImage-dtb.  We prefer to use the -dtb extension if given the choice.
