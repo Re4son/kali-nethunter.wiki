@@ -2,7 +2,7 @@
 
 ```
 make clean
-make lk_defconfig
+make msm8974_sec_defconfig
 make menuconfig
 ```
 
