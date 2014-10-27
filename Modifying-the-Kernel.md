@@ -74,7 +74,21 @@ Still in "Networking Support" > Bluetooth subsystem Support > Bluetooth Device D
 
 ![http://i.imgur.com/fwqE6m8.png](http://i.imgur.com/fwqE6m8.png)
 
-Save it as .config.
+Save it as .config. Make another build using the new config:
 
+```
+make
+```
 
-Make another build using the new config.
+If it builds then we can save the new config file:
+
+```
+cp .config arch/arm/configs/kali_defconfig
+```
+
+Now if we need to build/modify a new kernel we can just use:
+```
+make clean
+make kali_defconfig
+make # or if you want to modify make menuconfig
+```
