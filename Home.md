@@ -9,5 +9,5 @@ Welcome to the kali-nethunter wiki!
 ## Working Hardware:
 
 1. [Wireless Cards](https://github.com/offensive-security/kali-nethunter/wiki/Wireless-Cards)
-2. Currently Nethunter supports RTL-SDR
+2. SDR - RTL-SDR
 3. [Bluetooth](https://github.com/offensive-security/kali-nethunter/wiki/Bluetooth)
