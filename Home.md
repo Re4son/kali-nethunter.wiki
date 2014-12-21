@@ -1,4 +1,6 @@
 Welcome to the kali-nethunter wiki!
+## Preparing and installing NetHunter
+1. [All info can be found here] (http://nethunter.com/)
 
 ## Porting to New Device Guide:
 
