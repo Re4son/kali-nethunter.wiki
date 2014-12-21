@@ -6,6 +6,6 @@ Atheros
 * ATH9KHTC
 
 **The following devices are confirmed to be working with a Nethunter build:**
-
+* TP-Link TL-WN822N
 
 **The following devices are confirmed to NOT be working with a Nethunter build:**
