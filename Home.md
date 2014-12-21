@@ -14,6 +14,6 @@ Welcome to the kali-nethunter wiki!
 
 ## NetHunter App:
 
-The new and improved nethunter app can be found [here](https://github.com/offensive-security/kali-nethunter/blob/master/flash/data/app/nethunter.apk)
+1. The NetHunter App can be found [here](https://github.com/offensive-security/kali-nethunter/blob/master/flash/data/app/nethunter.apk)
 
-For more information and usage, please visit the [Nethunter app wiki](https://github.com/offensive-security/nethunter-app/wiki)
+2. For information and guides, visit the [Nethunter app wiki](https://github.com/offensive-security/nethunter-app/wiki)
