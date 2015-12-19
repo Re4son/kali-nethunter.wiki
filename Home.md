@@ -18,7 +18,9 @@ Want to better understand how NetHunter works? Read more about the various [Neth
 
 ## Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
-https://www.offensive-security.com/kali-linux-nethunter-download
+
+* https://www.offensive-security.com/kali-linux-nethunter-download
+
 Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image against the values on the Offensive Security NetHunter download page. If the SHA1 sums do not match, do not attempt to continue the installation procedure.
 
 ## Building NetHunter 
