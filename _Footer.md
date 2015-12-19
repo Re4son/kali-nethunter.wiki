@@ -1,1 +1,1 @@
-www.nethunter.com
+nethunter.com
