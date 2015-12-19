@@ -1,9 +1,7 @@
-Welcome to the kali-nethunter wiki!
-
-## What is the Kali NetHunter ?
+# What is the Kali NetHunter ?
 The Kali NetHunter is an Android ROM overlay which includes a robust Mobile Penetration Testing Platform. 
 
-### Supported Devices
+## Supported Devices
 NetHunter can be installed on several hardware platforms, including:
 * Nexus 4 - "mako"
 * Nexus 5 - "hammerhead"
@@ -14,16 +12,13 @@ NetHunter can be installed on several hardware platforms, including:
 * Nexus 10 - "mantaray"
 * OnePlus One 64/16 GB - "bacon"
 
-### NetHunter Components
-The NetHunter ROM overlay is composed of several parts that interact and rely on each other for proper operation. These parts include a custom Android Kernel, a Kali Linux Chroot and a NetHunter Android App. 
-#### Custom Android Kernel
-The custom kernel provides each device with unique features that are not available on stock kernels. All kernels provide HID (Keyboard to computer Support), OTG wireless support, and CDROM emulation support. Also, most support external SDR/Bluetooth and "y-cable charging" which allows you to charge your device while using an external device. If you are a power Android user, then you will benefit from the Multirom support in each kernel with the KEXEC patch.  Finally, the kernel provides additional patches/fixes to eliminate problems that may be caused by adding external wireless devices.
-#### Kali Linux chroot
-The Kali chroot is the heart of NetHunter and has specifically modified configuration files to work well with the Android eco-system.  You are given two options to download or install: minimal or full.  The minimal chroot, a little over 100mb, is a barebones basic Kali OS with nothing installed and is great for developers or anyone looking to customize.  The full chroot is where most users will want to download and comes is around 600mb.  The full chroot has everything needed to integrate with the Android application.
-#### NetHunter Android Application
-The Android application provides a simple interface to manage the Kali Linux Chroot and is a simple but powerful GUI.  The Android Application contains all the configuration files which are copied to the sdcard during the first run.  It also acts a bootup service and will run services you select when starting.  Additionally, the Android application allows you to interact with some preselected applications more easily such as: MANA, MPC, VNC, DuckHunter, HID attacks, and much more.  The latest version even includes a custom commands builder, allowing you to easily add/remove your favorite custom commands.
+## NetHunter Components
+
+[Nethunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components)
 
 ## Downloading NetHunter
+[Downloading-Nethunter]https://github.com/offensive-security/kali-nethunter/wiki/Downloading-Nethunter)
+
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
 https://www.offensive-security.com/kali-linux-nethunter-download
 Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image against the values on the Offensive Security NetHunter download page. If the SHA1 sums do not match, do not attempt to continue the installation procedure.
