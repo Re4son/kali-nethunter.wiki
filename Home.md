@@ -14,7 +14,7 @@ NetHunter can be installed on several hardware platforms, including:
 
 ## NetHunter Components
 
-Want to better understand how NetHunter works? Read more about the various [Nethunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components).
+Want to better understand how NetHunter works? Read more about the various [Nethunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components) which make up our mobile penetration testing platform.
 
 ## Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
@@ -22,9 +22,7 @@ https://www.offensive-security.com/kali-linux-nethunter-download
 Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image against the values on the Offensive Security NetHunter download page. If the SHA1 sums do not match, do not attempt to continue the installation procedure.
 
 ## Building NetHunter 
-Those of you who want to build a NetHunter image from our GitHub repositories may do so using our Python build scripts.  
-
-[building the Nethunter image](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter)
+Those of you who want to build a NetHunter image from our GitHub repositories may do so using our Python build scripts.  Check our [building the Nethunter image](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter) page for more information.
 
 ## Unlocking, flashing and rooting your Android device (Windows)
 For first time installations, it is usually best to completely flash your device "to stock" and bring it to a known good state. This will ensure a painless installation as possible, removing many of the variables that would cause an incomplete or failed installation. While there are many of ways to unlock and root your Android devices, we chose to use the Windows based "Boot Rootkit" by WugFresh. Depending on which type of device you’re setting up, choose the correct Boot Rootkit installer:
