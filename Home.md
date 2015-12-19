@@ -14,11 +14,9 @@ NetHunter can be installed on several hardware platforms, including:
 
 ## NetHunter Components
 
-[Nethunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components)
+Want to better understand how NetHunter works? Read more about the various [Nethunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components).
 
 ## Downloading NetHunter
-[Downloading-Nethunter]https://github.com/offensive-security/kali-nethunter/wiki/Downloading-Nethunter)
-
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
 https://www.offensive-security.com/kali-linux-nethunter-download
 Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image against the values on the Offensive Security NetHunter download page. If the SHA1 sums do not match, do not attempt to continue the installation procedure.
