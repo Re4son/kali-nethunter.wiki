@@ -30,12 +30,12 @@ Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image
 
 ## Building NetHunter 
 Those of you who want to build a NetHunter image from our GitHub repositories may do so using our Python build scripts.  
-'''
+```
 root@kali:~# git clone https://github.com/offensive-security/kali-nethunter
 root@kali:~# cd kali-nethunter/AnyKernel2
-'''
+```
 The main build script is located in the AnyKernel2 directory, and can be used to build images for multiple devices and Android OS versions, as shown below:
-'''
+```
 root@kali:~/kali-nethunter/AnyKernel2# python build.py -h
 usage: build.py [-h] [--device DEVICE] [--kitkat] [--lollipop] [--marshmallow]
                 [--forcedown] [--noaroma] [--uninstaller] [--kernel]
@@ -55,12 +55,12 @@ optional arguments:
   --uninstaller, -u     Create an uninstaller
   --kernel, -k          Build kernel only
 root@kali:~/kali-nethunter/AnyKernel2# 
-'''
+```
 
 To build a Lollipop image for a OnePlus One device:
-'''
+```
 root@kali:~/kali-nethunter/AnyKernel2# python build.py -d oneplus1 --lollipop
-'''
+```
 
 The resulting zip file image will be created in the AnyKernel2 directory – this is the zip file you will need to flash on your device later on.
 
@@ -68,7 +68,9 @@ The resulting zip file image will be created in the AnyKernel2 directory – thi
 For first time installations, it is usually best to completely flash your device “to stock” and bring it to a known good state. This will ensure a painless installation as possible, removing many of the variables that would cause an incomplete or failed installation. While there are many of ways to unlock and root your Android devices, we chose to use the Windows based “Boot Rootkit” by WugFresh. Depending on which type of device you’re setting up, choose the correct Boot Rootkit installer:
 * Nexus devices -  Nexus Boot Rootkit -  http://www.wugfresh.com/nrt/
 * OnePlus devices - Bacon Boot Rootkit -  http://www.wugfresh.com/brt/
+
 As our preferred device is a OnePlus One phone, we will be demonstrating the installation process using the BRT Windows program.
+
 ### Installation Caveats
 The initial installation of NetHunter can be a frustrating experience if the installation requirements are not met. Most of the installation issues arise from misconfigured Android drivers on your Windows system. It is therefore extremely important to make sure the Android drivers are installed properly before proceeding with the installation. Fortunately, the NRT and BRT applications help us with this process.
 ### Putting your device in "Developer Mode"
