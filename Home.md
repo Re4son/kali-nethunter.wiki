@@ -72,4 +72,3 @@ PLACEHOLDER
 
 1. The NetHunter App can be found [here](https://github.com/offensive-security/kali-nethunter/blob/master/flash/data/app/nethunter.apk)
 
-2. For information and guides, visit the [Nethunter app wiki](https://github.com/offensive-security/nethunter-app/wiki)
