@@ -42,11 +42,12 @@ Go back to the main Settings page and you will have a new section titled "Develo
 ### Installing BRT/ NRT and Google / Android Windows drivers
 Download and install the NRT/BRT application (as needed) and execute it for the first time. Once loaded, click the "Full Driver Installation Guide" button. A Windows with installation instructions will pop up – it is vital you read these instructions very carefully and follow them slowly. Once you have successfully completed a "Full Driver Test" on Step 4, proceed on with the installation process described below.
 ### Flashing back to Stock
+
 PLACEHOLDER
+
 Depending on the version of BRT you are using, you may need to manually apply "Over The Air" updates to your device before proceeding.  This is done by navigating to Settings -> About and tapping on the "System updates" field.  You may need to apply several updates before the device will be at the latest version, rebooting between each. Once there are no more updates, continue with the installation process described below.
 ### Rooting your Device
 PLACEHOLDER
-
 ### Installing the NetHunter Image
 PLACEHOLDER
 ### Post installation setup
