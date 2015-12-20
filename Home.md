@@ -23,6 +23,8 @@ Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image
 Those of you who want to build a NetHunter image from our GitHub repositories may do so using our Python build scripts.  Check our [building the Nethunter image](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter) page for more information.
 
 ## Installing NetHunter on your Android
+Now that you've either downloaded a NetHunter image of built one by yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes unlocking your device, updating it to stock AOSP (or CM in the case of OPO) and then rooting it.
+
 ### Unlocking and rooting your Android device (Windows)
 For first time installations, it is usually best to completely flash your device "to stock" and bring it to a known good state. This will ensure a painless installation as possible, removing many of the variables that would cause an incomplete or failed installation. While there are many of ways to unlock and root your Android devices, we chose to use the Windows based "Boot Rootkit" by WugFresh. Depending on which type of device you’re setting up, choose the correct Boot Rootkit installer:
 * Nexus devices -  Nexus Boot Rootkit -  http://www.wugfresh.com/nrt/
