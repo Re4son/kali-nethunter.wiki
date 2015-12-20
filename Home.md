@@ -12,6 +12,19 @@ NetHunter can be installed on several hardware platforms, listed below:
 * Nexus 10 - "mantaray"
 * **OnePlus One 64/16 GB - "bacon"**
 
+The following table explains which recommended and currently supported versions of the Android OS that NetHunter is built for:
+
+| Device        | Version  |
+| ------------- |:---------:|
+| Nexus 4       | 5.1.1	|
+| Nexus 5       | 5.1.1	|
+| Nexus 6       | 5.1.1	|
+| Nexus 7 (2012)| 5.1.1	|
+| Nexus 7 (2013)| 5.1.1	|
+| Nexus 9	| 5.1.1	|
+| Nexus 10	| 5.1.1	|
+| OnePlus One	| CM12	|
+
 ## Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
 
