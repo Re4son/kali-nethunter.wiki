@@ -40,7 +40,7 @@ For first time installations, it is usually best to completely flash your device
 * OnePlus devices - Bacon Boot Rootkit -  http://www.wugfresh.com/brt/
 
 ### Installing BRT/ NRT and Google / Android Windows drivers
-Download and install the NRT/BRT application (as needed) and execute it for the first time. Once loaded, click the "Full Driver Installation Guide" button. A Windows with installation instructions will pop up – it is vital you read these instructions very carefully and follow them slowly. Once you have successfully completed a "Full Driver Test" on Step 4, proceed on with the installation process described below.
+Download and install the NRT/BRT application (as needed) and execute it for the first time. Once loaded, click the "Full Driver Installation Guide" button. A Windows with installation instructions will pop up – **it is vital you read these instructions very carefully and follow them slowly**. Once you have successfully completed a "Full Driver Test" on Step 4, proceed on with the installation process described below.
 ### Flashing back to Stock
 
 PLACEHOLDER
