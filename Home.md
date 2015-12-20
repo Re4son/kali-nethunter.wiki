@@ -41,11 +41,11 @@ For first time installations, it is usually best to completely flash your device
 
 ### Installing BRT/ NRT and Google / Android Windows drivers
 Download and install the NRT/BRT application (as needed) and execute it for the first time. Once loaded, click the "Full Driver Installation Guide" button. A Windows with installation instructions will pop up – **it is vital you read these instructions very carefully and follow them slowly**. Once you have successfully completed a "Full Driver Test" on Step 4, proceed on with the installation process described below.
+
 ### Flashing back to Stock
+Flashing your device back to stock allows for an installation over a clean slate, reducing the possibility of errors during the installation process. You can "flash to stock" using either NRT or BRT - however make sure to adhere to the compatibility table outlined in the **Supported Devices and ROMs** section above.
 
-PLACEHOLDER
-
-Depending on the version of BRT you are using, you may need to manually apply "Over The Air" updates to your device before proceeding.  This is done by navigating to Settings -> About and tapping on the "System updates" field.  You may need to apply several updates before the device will be at the latest version, rebooting between each. Once there are no more updates, continue with the installation process described below.
+Depending on the version of NRT / BRT you are using, you may need to manually apply "Over The Air" updates to your device once flashed to stock. This is done by navigating to Settings -> About and tapping on the "System updates" field.  You may need to apply several updates before the device will be at the latest version, rebooting between each. Once there are no more updates, continue with the installation process described below.
 ### Rooting your Device
 PLACEHOLDER
 ### Installing the NetHunter Image
