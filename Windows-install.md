@@ -19,8 +19,7 @@ Flashing your device back to stock allows for an installation over a clean slate
 
 Depending on the version of NRT / BRT you are using, you may need to manually apply "Over The Air" updates to your device once flashed to stock. This is done by navigating to Settings -> About and tapping on the "System updates" field.  You may need to apply several updates before the device will be at the latest version, rebooting between each. Once there are no more updates, continue with the installation process described below.
 ## Rooting your Device
-PLACEHOLDER
+Once flashed, click on the "Root" button in the NRT / BRT application. From our experience, it is better if "Custom Recovery" is uncheked in this initial process. Once rooted, re-check "Custom Recovery" and hit the "Root" button again. This will install the TWRP custom recovery image on your Android device.
+
 ## Installing the NetHunter Image
-PLACEHOLDER
-## Post installation setup
-PLACEHOLDER
+Now that your Android phone is ready, transfer the NetHunter image to it, reboot in recovery mode, and flash the zip on your phone. Once done, reboot and bask int he glory of NetHunter!
