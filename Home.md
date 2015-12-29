@@ -26,7 +26,7 @@ Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image
 Those of you who want to build a NetHunter image from our GitHub repositories may do so using our Python build scripts.  Check our [building the Nethunter image](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter) page for more information.
 
 ## 4.0 Installing NetHunter on your Android
-Now that you've either downloaded a NetHunter image of built one by yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes **unlocking** your device, updating it to stock AOSP (or CM in the case of OPO) and then **rooting** it.
+Now that you've either downloaded a NetHunter image of built one by yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes **unlocking** your device, updating it to stock AOSP (or CM in the case of OPO) and then **rooting** it. Once rooted, all that remains it to flash the NetHunter image zip file onto your Android device.
 
 ### 4.1 Installing from Windows
 While there are many ways of unlocking and rooting your Android devices from a Windows OS, our preferred method involves using the [Nexus Root Toolkit](http://www.wugfresh.com/nrt/) (for Nexus devices) and the [Bacon Root Toolkit](http://www.wugfresh.com/brt/). For further instructions check the [Installing from Windows](https://github.com/offensive-security/kali-nethunter/wiki/Windows-install) guide.
@@ -34,10 +34,10 @@ While there are many ways of unlocking and rooting your Android devices from a W
 **IMPORTANT NOTE**: The initial installation of NetHunter can be a frustrating experience if the installation requirements are not met. Most of the installation issues arise from misconfigured Android drivers on your Windows system. It is therefore extremely important to make sure the Android drivers are installed properly before proceeding with the installation. Make sure you carefully follow the **"Installing BRT/ NRT and Google / Android Windows drivers"** process described below in order to minimise frustration.
 
 ### 4.2 Installing from Linux / OSX
-PLACEHOLDER
+Alternatively, if you would like to preform the unlocking, flashing and rooting from a Linux / OSX machine, you can check out the [NetHunter Linux Root Toolkit](https://github.com/jmingov/Nethunter-LRT) by @jmingov. 
 
 ## 5.0 Post installation setup
-PLACEHOLDER
+Some ideas for post installation instructinons?
 
 ## 6.0 Porting NetHunter to new Devices:
 
