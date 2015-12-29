@@ -1,0 +1,26 @@
+# Installing NetHunter from Windows
+
+## Installation Caveats
+The initial installation of NetHunter can be a frustrating experience if the installation requirements are not met. Most of the installation issues arise from misconfigured Android drivers on your Windows system. It is therefore extremely important to make sure the Android drivers are installed properly before proceeding with the installation. Make sure you carefully follow the **"Installing BRT/ NRT and Google / Android Windows drivers"** process described below in order to minimise frustration.
+
+## Putting your device in "Developer Mode"
+Before the installation begins you must enable "Developer mode" on your device. This is done by navigating to Settings -> About and tapping on the "Build number" field 7 times until you receive the notification that developer mode has been enabled. Go back to the main Settings page and you will have a new section titled "Developer options". Tap on the new "Developer options" field and enable both the "Advanced Reboot" and "Android Debugging" options.
+
+## Unlocking and rooting your Android device (Windows)
+For first time installations, it is usually best to completely flash your device "to stock" and bring it to a known good state. This will ensure a painless installation as possible, removing many of the variables that would cause an incomplete or failed installation. While there are many of ways to unlock and root your Android devices, we chose to use the Windows based "Boot Rootkit" by WugFresh. Depending on which type of device you’re setting up, choose the correct Boot Rootkit installer:
+* Nexus devices -  Nexus Boot Rootkit -  http://www.wugfresh.com/nrt/
+* OnePlus devices - Bacon Boot Rootkit -  http://www.wugfresh.com/brt/
+
+## Installing BRT/ NRT and Google / Android Windows drivers
+Download and install the NRT/BRT application (as needed) and execute it for the first time. Once loaded, click the "Full Driver Installation Guide" button. A Windows with installation instructions will pop up – **it is vital you read these instructions very carefully and follow them slowly**. Once you have successfully completed a "Full Driver Test" on Step 4, proceed on with the installation process described below.
+
+## Flashing back to Stock
+Flashing your device back to stock allows for an installation over a clean slate, reducing the possibility of errors during the installation process. You can "flash to stock" using either NRT or BRT - however make sure to adhere to the compatibility table outlined in the **Supported Devices and ROMs** section above.
+
+Depending on the version of NRT / BRT you are using, you may need to manually apply "Over The Air" updates to your device once flashed to stock. This is done by navigating to Settings -> About and tapping on the "System updates" field.  You may need to apply several updates before the device will be at the latest version, rebooting between each. Once there are no more updates, continue with the installation process described below.
+## Rooting your Device
+PLACEHOLDER
+## Installing the NetHunter Image
+PLACEHOLDER
+## Post installation setup
+PLACEHOLDER
