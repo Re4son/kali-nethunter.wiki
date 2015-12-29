@@ -34,7 +34,7 @@ While there are many ways of unlocking and rooting your Android devices from a W
 **IMPORTANT NOTE**: The initial installation of NetHunter can be a frustrating experience if the installation requirements are not met. Most of the installation issues arise from misconfigured Android drivers on your Windows system. It is therefore extremely important to make sure the Android drivers are installed properly before proceeding with the installation. Make sure you carefully follow the **"Installing BRT/ NRT and Google / Android Windows drivers"** process described below in order to minimise frustration.
 
 ### 4.2 Installing from Linux / OSX
-Alternatively, if you would like to preform the unlocking, flashing and rooting from a Linux / OSX machine, you can check out the [NetHunter Linux Root Toolkit](https://github.com/jmingov/Nethunter-LRT) by @jmingov. 
+Alternatively, if you would like to preform the unlocking, flashing and rooting from a Linux / OSX machine, you can check out the [NetHunter Linux Root Toolkit](https://github.com/jmingov/Nethunter-LRT) by @3boll (jmingov). 
 
 ## 5.0 Post installation setup
 Some ideas for post installation instructinons?
