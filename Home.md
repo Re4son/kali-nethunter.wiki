@@ -28,6 +28,8 @@ Those of you who want to build a NetHunter image from our GitHub repositories ma
 ## 4.0 Installing NetHunter on your Android
 Now that you've either downloaded a NetHunter image of built one by yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes **unlocking** your device, updating it to stock AOSP (or CM in the case of OPO) and then **rooting** it. Once rooted, all that remains it to flash the NetHunter image zip file onto your Android device.
 
+**IMPORTANT NOTE**: To ensure a hassle free installation, use USB 2.0 ports during the installation. If installations fail inexplicably, it's most likely USB version standard issue. We use a powered USB 2.0 hub to connect our OPO to a computer during installations!
+
 ### 4.1 Installing from Windows
 While there are many ways of unlocking and rooting your Android devices from a Windows OS, our preferred method involves using the [Nexus Root Toolkit](http://www.wugfresh.com/nrt/) (for Nexus devices) and the [Bacon Root Toolkit](http://www.wugfresh.com/brt/) (for OnePlus One devices). For further instructions check the [Installing from Windows](https://github.com/offensive-security/kali-nethunter/wiki/Windows-install) guide.
 
