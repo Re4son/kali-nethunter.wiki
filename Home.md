@@ -32,7 +32,7 @@ Now that you've either downloaded a NetHunter image of built one by yourself, th
 
 ### 4.1 Installing from Linux / OSX
 
-Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/jmingov/Nethunter-LRT) by @3boll (jmingov).
+Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/offensive-security/nethunter-LRT) by @3boll (jmingov).
 
 ### 4.2 Installing from Windows
 
@@ -41,7 +41,12 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 **IMPORTANT NOTE**: The initial installation of NetHunter can be a frustrating experience if the installation requirements are not met. Most of the installation issues arise from misconfigured Android drivers on your Windows system. It is therefore extremely important to make sure the Android drivers are installed properly before proceeding with the installation. Make sure you carefully follow the **"Installing BRT/ NRT and Google / Android Windows drivers"** process described below in the "Installing from Windows" section.
 
 ## 5.0 Post installation setup
-Some ideas for post installation instructinons?
+
+* Open NetHunter App and start the Kali Chroot Manager.
+* Set up Hacker Keyboard.
+* Configure Kali Services, such as SSH.
+* Set up custom commands.
+* Initialize the Exploit Database.
 
 ## 6.0 Porting NetHunter to new Devices:
 
