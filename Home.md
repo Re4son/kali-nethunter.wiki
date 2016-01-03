@@ -53,7 +53,7 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * **Kali Chroot Manager** - For managing chroot metapackage installations. 
 * **Check App Update** - For checking Kali NetHunter Adnroid App updates.
 * **Kali Launcher** - Launcher for terminals, wifite, mifare dumps, etc.
-* **Kali Services** - Start and stop various chrooted services. Enable or disable them at boot time.
+* **Kali Services** - Start / stop various chrooted services. Enable or disable them at boot time.
 * **Custom Commands** - Add your own custom commands and functions to the launcher.
 * **VNC Manager** - Set up an instant VNC session with yoru Kali chroot.
 * **HID Attacks** - various HID attacks .
