@@ -32,7 +32,7 @@ Now that you've either downloaded a NetHunter image of built one by yourself, th
 
 ### 4.1 Installing from Linux / OSX
 
-Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/offensive-security/nethunter-LRT) by @3boll (jmingov).
+Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/offensive-security/nethunter-LRT) by @jmingov.
 
 ### 4.2 Installing from Windows
 
