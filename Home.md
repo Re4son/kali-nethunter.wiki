@@ -49,22 +49,22 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * Initialize the Exploit Database.
 
 ## 6.0 Kali NetHunter Attacks and Features
-* Home
-* Kali Chroot Manager
-* Check App Update
-* Kali Launcher
-* Kali Services
-* Custom Commands
-* VNC Manager
-* HID Attacks
-* DuckHunter HID
-* BadUSB MITM Attack
-* Mana Wireless Toolkit
-* MITM Framework
-* NMap Scan
-* Metasploit Payload Generator
-* Searchsploit
-* MAC Changer
+* Home Screen - General information panel, network iterface adresses and HIS device status.
+* Kali Chroot Manager - For managing chroot metapackage installations. 
+* Check App Update - For checking Kali NetHunter Adnroid App updates.
+* Kali Launcher - Launcher for common commands such as opening terminals, wifite, mifare dumps, etc.
+* Kali Services - Start and stop various chrooted services, as well as enable or disable them at boot time.
+* Custom Commands - Add your own custom commands and functions to the launcher.
+* VNC Manager - Set up an instant VNC session with yoru Kali chroot.
+* HID Attacks - various HID attacks .
+* DuckHunter HID - Rubber Ducky style HID attacks
+* BadUSB MITM Attack - Nuff said.
+* Mana Wireless Toolkit - Setup a malicious Access Point.
+* MITM Framework - Various MITM attacks, inject binary backdoors into downloaded executables.
+* NMap Scan - Quick NMap scaner interface.
+* Metasploit Payload Generator - Generating Metasploit payloads on the fly.
+* Searchsploit - Easy searching for exploits in the Exploit-DB.
+* MAC Changer - Change your wifi MAC address (only on certain devices)
 
 ## 7.0 Porting NetHunter to new Devices:
 
