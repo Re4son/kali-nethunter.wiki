@@ -1,10 +1,12 @@
 # Kali NetHunter Documentation
-[[images/nethunter-onePlus.png]]
 
 The Kali NetHunter is an Android ROM overlay which includes a robust **Mobile Penetration Testing Platform**. The overlay includes a custom kernel, a Kali Linux chroot, and an accompanying Android application, which allows for easier interaction with various security tools and attacks. Beyond the [penetration testing tools](http://tools.kali.org) arsenal within Kali Linux, NetHunter supports several additional classes, such as **HID Keyboard Attacks**, **BadUSB attacks**, **Evil AP Mana attacks** and much more. For more information about the moving parts that make NetHunter, check our [Nethunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components) page. NetHunter is an open-source project developed by [Offensive Security](https://www.offensive-security.com). 
 
 ## 1.0 Supported Devices and ROMs
 The following table lays out NetHunter supported hardware, as well as the corresponding ROM or AOSP version for which NetHunter is built for:
+<table>
+<tr>
+<td>
 
 | Device        | Version  |
 | ------------- |:---------:|
@@ -16,6 +18,14 @@ The following table lays out NetHunter supported hardware, as well as the corres
 | Nexus 9 (volantis)| 5.1.1	|
 | Nexus 10 (mantaray)| 5.1.1	|
 | OnePlus One (bacon)| CM 12.1|
+
+</td>
+<td>
+[[images/nethunter-onePlus.png]]
+</td>
+</tr>
+</table>
+
 
 ## 2.0 Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
