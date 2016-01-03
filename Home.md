@@ -48,7 +48,25 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * Set up custom commands.
 * Initialize the Exploit Database.
 
-## 6.0 Porting NetHunter to new Devices:
+## 6.0 Kali NetHunter Attacks and Features
+* Home
+* Kali Chroot Manager
+* Check App Update
+* Kali Launcher
+* Kali Services
+* Custom Commands
+* VNC Manager
+* HID Attacks
+* DuckHunter HID
+* BadUSB MITM Attack
+* Mana Wireless Toolkit
+* MITM Framework
+* NMap Scan
+* Metasploit Payload Generator
+* Searchsploit
+* MAC Changer
+
+## 7.0 Porting NetHunter to new Devices:
 
 If you're interested in porting NetHunter to other Andropid devices, check the following links. If your port works, make sure to tell us about it, so we can include these kernels in our releases.
 
@@ -56,7 +74,7 @@ If you're interested in porting NetHunter to other Andropid devices, check the f
 2. [Modifying a Kernel](https://github.com/offensive-security/kali-nethunter/wiki/Modifying-the-Kernel)
 3. [Building a device script](https://github.com/offensive-security/kali-nethunter/wiki/Building-a-new-Device-File)
 
-## 7.0 Working Hardware:
+## 8.0 Known Working Hardware:
 
 1. [Wireless Cards](https://github.com/offensive-security/kali-nethunter/wiki/Wireless-Cards)
 2. SDR - RTL-SDR
