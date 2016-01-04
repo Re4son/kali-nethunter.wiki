@@ -37,8 +37,6 @@ Our preferred method for installing NetHunter on our devices using Linux or OSX 
 
 Alternatively, if you would like to preform the unlocking, flashing, and rooting from a Windows OS, you can use the [Nexus Root Toolkit](http://www.wugfresh.com/nrt/) (for Nexus devices) and the [Bacon Root Toolkit](http://www.wugfresh.com/brt/) (for OnePlus One devices). For further instructions, check the [Installing from Windows](https://github.com/offensive-security/kali-nethunter/wiki/Windows-install) guide.
 
-**IMPORTANT NOTE**: The initial installation of NetHunter can be a frustrating experience if the installation requirements are not met. Most of the installation issues arise from misconfigured Android drivers on your Windows system. It is therefore extremely important to make sure the Android drivers are installed properly before proceeding with the installation. Make sure you carefully follow the **"Installing BRT/ NRT and Google / Android Windows drivers"** process described below in the "Installing from Windows" section.
-
 ## 5.0 Post Installation Setup
 
 * Open the NetHunter App and start the Kali Chroot Manager.
