@@ -12,7 +12,7 @@
 * @[binkybear](https://twitter.com/_binkybear)
 * @[jmingov](https://twitter.com/jmingov)
 * @fattire
-* @[muts](https://twitter.com/kalilinux)
+* @[kalilinux](https://twitter.com/kalilinux)
 
 ###NetHunter Community
 * IRC Freenode #nethunter
