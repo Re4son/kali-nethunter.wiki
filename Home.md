@@ -49,7 +49,7 @@ Alternatively, if you would like to preform the unlocking, flashing, and rooting
 * Set up custom commands.
 * Initialize the Exploit Database.
 
-## 6.0 Kali NetHunter Attacks and Features
+NH-App-Csploit.md## 6.0 Kali NetHunter Attacks and Features
 ####Kali NetHunter Application
 * [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network interfaces and HID device status.
 * [**Kali Chroot Manager**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For managing chroot metapackage installations.
@@ -68,13 +68,12 @@ Alternatively, if you would like to preform the unlocking, flashing, and rooting
 * [**Searchsploit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Searchsploit) - Easy searching for exploits in the Exploit-DB.
 
 ####3rd Party Android Applications
-* NetHunter Terminal Application
-* DriveDroid
-* USB Keyboard
-* Shodan
-* Router Keygen
-* cSploit
-* Hacker Keyboard
+* [**NetHunter Terminal Application**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Terminal)
+* [**DriveDroid**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-DriveDriod)
+* [**USB Keyboard**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Keyboard)
+* [**Shodan**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Shodan)
+* [**Router Keygen**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Router-Keygen)
+* [**cSploit**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Csploit)
 
 ## 7.0 Porting NetHunter to New Devices:
 
