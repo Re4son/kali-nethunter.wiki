@@ -13,3 +13,7 @@
 * @jmingov
 * @fattire
 * @muts
+
+###NetHunter Community
+* IRC Freenode #nethunter
+* Kali Nethunter forums
