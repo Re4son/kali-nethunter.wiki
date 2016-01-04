@@ -53,9 +53,9 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * **Home Screen** - General information panel, network iterface adresses and HID device status.
 * **Kali Chroot Manager** - For managing chroot metapackage installations. 
 * **Check App Update** - For checking Kali NetHunter Android App updates.
-* **Kali Launcher** - Launcher for terminals, wifite, mifare dumps, etc.
 * **Kali Services** - Start / stop various chrooted services. Enable or disable them at boot time.
 * **Custom Commands** - Add your own custom commands and functions to the launcher.
+* **MAC Changer** - Change your wifi MAC address (only on certain devices)
 * **VNC Manager** - Set up an instant VNC session with your Kali chroot.
 * **HID Attacks** - Various HID attacks, Teensy style.
 * **DuckHunter HID** - Rubber Ducky style HID attacks
@@ -65,7 +65,6 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * **NMap Scan** - Quick NMap scaner interface.
 * **Metasploit Payload Generator** - Generating Metasploit payloads on the fly.
 * **Searchsploit** - Easy searching for exploits in the Exploit-DB.
-* **MAC Changer** - Change your wifi MAC address (only on certain devices)
 
 ## 7.0 Porting NetHunter to new Devices:
 
