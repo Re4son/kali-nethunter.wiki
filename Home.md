@@ -50,7 +50,7 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * Initialize the Exploit Database.
 
 ## 6.0 Kali NetHunter Attacks and Features
-* **Home Screen** - General information panel, network iterface adresses and HID device status.
+* [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network iterface adresses and HID device status.
 * **Kali Chroot Manager** - For managing chroot metapackage installations. 
 * **Check App Update** - For checking Kali NetHunter Android App updates.
 * **Kali Services** - Start / stop various chrooted services. Enable or disable them at boot time.
