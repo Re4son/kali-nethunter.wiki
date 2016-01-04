@@ -15,5 +15,5 @@
 * @[kalilinux](https://twitter.com/kalilinux)
 
 ###NetHunter Community
-* IRC Freenode #nethunter
+* IRC Freenode [#nethunter](http://webchat.freenode.net/?randomnick=1&channels=nethunter)
 * [Kali Nethunter forums](https://forums.kali.org/forumdisplay.php?14-NetHunter-Forums)
