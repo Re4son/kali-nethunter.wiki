@@ -9,10 +9,10 @@
 * [Known Working Hardware](https://github.com/offensive-security/kali-nethunter/wiki#80-known-working-hardware)
 
 ###NetHunter Developers
-* @binkybear
-* @jmingov
+* @[binkybear](https://twitter.com/_binkybear)
+* @[jmingov](https://twitter.com/jmingov)
 * @fattire
-* @muts
+* @[muts](https://twitter.com/kalilinux)
 
 ###NetHunter Community
 * IRC Freenode #nethunter
