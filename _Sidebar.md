@@ -11,7 +11,7 @@
 ###NetHunter Developers
 * @[binkybear](https://twitter.com/_binkybear)
 * @[jmingov](https://twitter.com/jmingov)
-* @fattire
+* @[fattire](https://twitter.com/fat__tire)
 * @[kalilinux](https://twitter.com/kalilinux)
 
 ###NetHunter Community
