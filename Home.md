@@ -7,14 +7,14 @@ The following table lays out NetHunter supported hardware, as well as the corres
 
 | Device        | AOSP Version  	|Notes		|
 | ------------- |:---------:		|---------------|
-| Nexus 4 (mako)| 5.1.1 or 6.0		|	|
-| Nexus 5 (hammerhead)| 5.1.1 or 6.0	|	|
-| Nexus 6 (shamu)| 5.1.1 or 6.0		|	|
-| Nexus 7 2012 (nakasi)| 5.1.1 or 6.0	|	|
-| Nexus 7 2013 (razor)| 5.1.1 or 6.0	|	|
-| Nexus 9 (volantis)| 5.1.1 or 6.0	|	|
-| Nexus 10 (mantaray)| 5.1.1 or 6.0	|	|
-| OnePlus One (bacon)| CM 12.1		|Our preferred device	|
+| Nexus 4 (mako)| **5.1.1** or **6.0**		|	|
+| Nexus 5 (hammerhead)| **5.1.1** or **6.0**	|	|
+| Nexus 6 (shamu)| **5.1.1** or **6.0**		|	|
+| Nexus 7 2012 (nakasi)| **5.1.1** or **6.0**	|	|
+| Nexus 7 2013 (razor)| **5.1.1** or **6.0**	|	|
+| Nexus 9 (volantis)| **5.1.1** or **6.0**	|	|
+| Nexus 10 (mantaray)| **5.1.1** or **6.0**	|	|
+| OnePlus One (bacon)| **CM 12.1**		|Our preferred device	|
 
 ## 2.0 Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page, located at the following URL:
