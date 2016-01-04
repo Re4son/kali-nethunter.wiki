@@ -29,8 +29,6 @@ Those of you who want to build a NetHunter image from our GitHub repository may 
 ## 4.0 Installing NetHunter on your Android
 Now that you've either downloaded a NetHunter image or built one yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes **unlocking** your device, updating it to stock AOSP (or CM in the case of OPO), and then **rooting** it. Once rooted, all that remains is to flash the NetHunter image zip file onto your Android device.
 
-**IMPORTANT NOTE**: To ensure a hassle free installation, use USB 2.0 ports during the installation. If installations fail inexplicably, it's most likely a USB version standard issue. We use a powered USB 2.0 hub to connect our OPO to a computer during installation.
-
 ### 4.1 Installing from Linux / OSX
 
 Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/offensive-security/nethunter-LRT) by @jmingov.
