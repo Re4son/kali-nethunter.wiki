@@ -13,7 +13,7 @@
 * @[jmingov](https://twitter.com/jmingov)
 * @[fattire](https://twitter.com/fat__tire)
 * @[kalilinux](https://twitter.com/kalilinux)
-
+* And the [community](https://github.com/offensive-security/kali-nethunter/graphs/contributors)!
 ###NetHunter Community
 * IRC Freenode [#nethunter](http://webchat.freenode.net/?randomnick=1&channels=nethunter)
 * [Kali Nethunter forums](https://forums.kali.org/forumdisplay.php?14-NetHunter-Forums)
