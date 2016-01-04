@@ -1,4 +1,4 @@
-###NetHunter Documentation
+###Table of Contents
 * [Supported Devices and ROMs](https://github.com/offensive-security/kali-nethunter/wiki#10-supported-devices-and-roms)
 * [Downloading NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#20-downloading-nethunter)
 * [Building NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#30-building-nethunter)
