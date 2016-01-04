@@ -49,7 +49,7 @@ Alternatively, if you would like to preform the unlocking, flashing, and rooting
 * Set up custom commands.
 * Initialize the Exploit Database.
 
-NH-App-Csploit.md## 6.0 Kali NetHunter Attacks and Features
+## 6.0 Kali NetHunter Attacks and Features
 ####Kali NetHunter Application
 * [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network interfaces and HID device status.
 * [**Kali Chroot Manager**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For managing chroot metapackage installations.
