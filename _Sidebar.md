@@ -7,3 +7,8 @@
 * [Kali NetHunter Attacks](https://github.com/offensive-security/kali-nethunter/wiki#60-kali-nethunter-attacks-and-features)
 * [Porting NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#70-porting-nethunter-to-new-devices)
 * [Known Working Hardware](https://github.com/offensive-security/kali-nethunter/wiki#80-known-working-hardware)
+###NetHunter Developers
+* @binkybear
+* @jmingov
+* @fattire
+* @muts
