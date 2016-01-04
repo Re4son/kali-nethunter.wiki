@@ -50,6 +50,7 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * Initialize the Exploit Database.
 
 ## 6.0 Kali NetHunter Attacks and Features
+####Kali NetHunter Application
 * [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network iterface adresses and HID device status.
 * [**Kali Chroot Manager**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For managing chroot metapackage installations.
 * [**Check App Update**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For checking Kali NetHunter Android App updates.
@@ -65,6 +66,15 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 * [**NMap Scan**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-NMAP) - Quick NMap scaner interface.
 * [**Metasploit Payload Generator**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MPG) - Generating Metasploit payloads on the fly.
 * [**Searchsploit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Searchsploit) - Easy searching for exploits in the Exploit-DB.
+
+####3rd party Android Applications
+* NetHunter Terminal Application
+* DriveDriod
+* USB Keyboard
+* Shodan
+* Router Keygen
+* cSploit
+* Hacker Keyboard
 
 ## 7.0 Porting NetHunter to new Devices:
 
