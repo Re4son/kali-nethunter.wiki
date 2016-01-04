@@ -16,4 +16,4 @@
 
 ###NetHunter Community
 * IRC Freenode #nethunter
-* Kali Nethunter forums
+* [Kali Nethunter forums](https://forums.kali.org/forumdisplay.php?14-NetHunter-Forums)
