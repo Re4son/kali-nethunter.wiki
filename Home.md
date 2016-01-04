@@ -67,7 +67,7 @@ NH-App-Csploit.md## 6.0 Kali NetHunter Attacks and Features
 * [**Metasploit Payload Generator**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MPG) - Generating Metasploit payloads on the fly.
 * [**Searchsploit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Searchsploit) - Easy searching for exploits in the Exploit-DB.
 
-####3rd Party Android Applications
+####3rd Party Android Applications (WIP)
 * [**NetHunter Terminal Application**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Terminal)
 * [**DriveDroid**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-DriveDriod)
 * [**USB Keyboard**](https://github.com/offensive-security/kali-nethunter/wiki/NH-App-Keyboard)
