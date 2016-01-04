@@ -1,3 +1,3 @@
-#NetHunter NMAP Scan
+#NetHunter Nmap Scan
 
 [[images/nethunter-nmap.png]]

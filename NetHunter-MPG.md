@@ -1,3 +1,3 @@
-#NetHunter Metasploit payload Generator
+#NetHunter Metasploit Payload Generator
 
 [[images/nethunter-mpc.png]]

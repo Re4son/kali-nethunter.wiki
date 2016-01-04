@@ -1,11 +1,13 @@
-External wireless cards are necessary because Android devices to not support monitor mode.  A couple limitations are Android devices require a USB-OTG cable and the power output is limited.  Because of this limitation, not all wireless cards can receive the necessary power output and may not external power (y-cable) support.
+# Wireless Cards and NetHunter
 
-**The follow chipsets are supported by default in most of it not all Nethunter kernels:**
+External wireless cards are necessary because Android devices do not support monitor mode. A couple of limitations are that Android devices require a USB-OTG cable and the power output is limited.  Because of these limitations, not all wireless cards can receive the necessary power output and may not have external power (y-cable) support.
+
+**The following chipsets are supported by default in most, if not all, NetHunter kernels:**
 
 Atheros
 * ATH9KHTC
 
-**The following devices are confirmed to be working with a Nethunter build:**
+**The following devices are confirmed to be working with a NetHunter build:**
 * TP-Link TL-WN822N
 
-**The following devices are confirmed to NOT be working with a Nethunter build:**
+**The following devices are confirmed to NOT be working with a NetHunter build:**
