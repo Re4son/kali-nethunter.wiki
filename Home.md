@@ -51,7 +51,7 @@ Alternatively, if you would like to preform the unlocking, flashing, and rooting
 
 ## 6.0 Kali NetHunter Attacks and Features
 ####Kali NetHunter Application
-* [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network interface addresses, and HID device status.
+* [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network interfaces and HID device status.
 * [**Kali Chroot Manager**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For managing chroot metapackage installations.
 * [**Check App Update**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For checking Kali NetHunter Android App updates.
 * [**Kali Services**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Kali-Services) - Start / stop various chrooted services. Enable or disable them at boot time.
