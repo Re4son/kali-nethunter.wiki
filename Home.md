@@ -51,20 +51,20 @@ Alternatively, if you would like to preform the unlocking, flashing and rooting 
 
 ## 6.0 Kali NetHunter Attacks and Features
 * [**Home Screen**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Home-Screen) - General information panel, network iterface adresses and HID device status.
-* **Kali Chroot Manager** - For managing chroot metapackage installations. 
-* **Check App Update** - For checking Kali NetHunter Android App updates.
-* **Kali Services** - Start / stop various chrooted services. Enable or disable them at boot time.
-* **Custom Commands** - Add your own custom commands and functions to the launcher.
-* **MAC Changer** - Change your wifi MAC address (only on certain devices)
-* **VNC Manager** - Set up an instant VNC session with your Kali chroot.
-* **HID Attacks** - Various HID attacks, Teensy style.
-* **DuckHunter HID** - Rubber Ducky style HID attacks
-* **BadUSB MITM Attack** - Nuff said.
-* **Mana Wireless Toolkit** - Setup a malicious Access Point at a click of a button.
-* **MITM Framework** - Inject binary backdoors into downloaded executables on the fly.
-* **NMap Scan** - Quick NMap scaner interface.
-* **Metasploit Payload Generator** - Generating Metasploit payloads on the fly.
-* **Searchsploit** - Easy searching for exploits in the Exploit-DB.
+* [**Kali Chroot Manager**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For managing chroot metapackage installations.
+* [**Check App Update**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Chroot-Manager) - For checking Kali NetHunter Android App updates.
+* [**Kali Services**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Kali-Services) - Start / stop various chrooted services. Enable or disable them at boot time.
+* [**Custom Commands**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Custom-Commands) - Add your own custom commands and functions to the launcher.
+* [**MAC Changer**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MAC-Changer) - Change your wifi MAC address (only on certain devices)
+* [**VNC Manager**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-VNC-Manager) - Set up an instant VNC session with your Kali chroot.
+* [**HID Attacks**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-HID-Attacks) - Various HID attacks, Teensy style.
+* [**DuckHunter HID**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-DuckHunter) - Rubber Ducky style HID attacks
+* [**BadUSB MITM Attack**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-BadUSB) - Nuff said.
+* [**Mana Wireless Toolkit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Mana-Wireless) - Setup a malicious Access Point at a click of a button.
+* [**MITM Framework**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MITMf) - Inject binary backdoors into downloaded executables on the fly.
+* [**NMap Scan**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-NMAP) - Quick NMap scaner interface.
+* [**Metasploit Payload Generator**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MPG) - Generating Metasploit payloads on the fly.
+* [**Searchsploit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Searchsploit) - Easy searching for exploits in the Exploit-DB.
 
 ## 7.0 Porting NetHunter to new Devices:
 
