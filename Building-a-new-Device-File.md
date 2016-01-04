@@ -1,22 +1,22 @@
-# Device File
+# Building a New Device File
 
-The device file is a bash script which builds the kernel based off the sources you defined and copies over your edify installer.  The edify installer is what allows you to flash the kernel in TWRP/Clockwork Mod.
+The device file is a bash script that builds the kernel based off the sources you defined and copies over your edify installer.  The edify installer is what allows you to flash the kernel in TWRP/Clockwork Mod.
 
 ------------------
 
-Around line 50 in androidmenu.sh you will see source/links to device files.  All device/kernel build scripts reside in the devices folder.  Here is how a typical nexus is broken down in devices/nexusXX:
+At around line 50 in **androidmenu.sh**, you will see source/links to device files.  All device/kernel build scripts reside in the devices folder.  Here is how a typical nexus is broken down in devices/nexusXX:
 
 ```
-f_nexusXX_kernel(){ 
+f_nexusXX_kernel(){
 ```
-This is the function that starts the build. It's called in androidmenu.sh main menu.
+This is the function that starts the build. It's called in the **androidmenu.sh** main menu.
 
-Next part is frozen kernel option and update script checker.  Not crucial to build script so I will remove it from instructions.
+The next part is the frozen kernel option and update script checker.  This is not crucial to the build script so will not be discussed in these instructions.
 
 ```
 f_kernel_build_init
 ```
-This downloads the android toolchain/ copies typical kernel build templates
+This downloads the android toolchain/copies typical kernel build templates
 ```
 if [ $LOCALGIT == 1 ]; then
   echo "Copying kernel to rootfs"
@@ -26,13 +26,13 @@ else
 fi
 cd ${basedir}/kernel
 ```
-This is where you will want to define the kernel folder.  You have two options.  Copy a local kernel folder or download one from github.  Localgit is set in androidmenu.sh and you will have to have a copy of the kernel folder in order for it to work.  Change the "XX" to name of kernel.
+This is where you will want to define the kernel folder.  You have two options:  Ccpy a local kernel folder or download one from GitHub.  _Localgit_ is set in **androidmenu.sh** and you will have to have a copy of the kernel folder in order for it to work.  Change the "XX" to the name of the kernel.
 ```
 make clean
 sleep 10
 make kali_defconfig
 ```
-Now we are building the kernel.  We make clean to start fresh then use the configuration file kali_defconfig.  The config files live in arch/arm/configs in the kernel folder.  We are getting a bit ahead of ourselves though!
+Now we are building the kernel.  We `make clean` to start fresh then use the configuration file _kali_defconfig_.  The config files live in **arch/arm/configs** in the **kernel** folder.  We are getting a bit ahead of ourselves though!
 ```
 # Attach kernel builder to updater-script
 echo "#KERNEL_SCRIPT_START" >> ${basedir}/flashkernel/META-INF/com/google/android/updater-script
@@ -40,10 +40,10 @@ cat << EOF > ${basedir}/flashkernel/META-INF/com/google/android/updater-script
 # <-- This is where the kernel installer will go
 EOF
 ```
-We attach the edify script that will be used to install the kernel.  It's best to see an example by looking at another device
+We attach the edify script that will be used to install the kernel.  It's best to see an example by looking at another device.
 ```
 f_kernel_build
 fi
 }
 ```
-This is the final portion.  It will copy kernel to flashable folder then zip up everything for you.
+This is the final portion.  It will copy the kernel to the **flashable** folder then zip up everything for you.
