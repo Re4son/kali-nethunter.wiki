@@ -1,6 +1,6 @@
 # Kali NetHunter Documentation
 
-The Kali NetHunter is an Android ROM overlay that includes a robust **Mobile Penetration Testing Platform**. The overlay includes a custom kernel, a Kali Linux chroot, and an accompanying Android application, which allows for easier interaction with various security tools and attacks. Beyond the [penetration testing tools](http://tools.kali.org) arsenal within Kali Linux, NetHunter also supports several additional classes, such as **HID Keyboard Attacks**, **BadUSB attacks**, **Evil AP Mana attacks**, and much more. For more information about the moving parts that make up NetHunter, check out our [NetHunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components) page. NetHunter is an open-source project developed by [Offensive Security](https://www.offensive-security.com) and the community.
+The Kali NetHunter is an Android ROM overlay that includes a robust **Mobile Penetration Testing Platform**. The overlay includes a custom kernel, a Kali Linux chroot, and an accompanying Android application, which allows for easier interaction with various security tools and attacks. Beyond the [penetration testing tools](http://tools.kali.org) arsenal within Kali Linux, NetHunter also supports several additional classes, such as **HID Keyboard Attacks**, **BadUSB attacks**, **Evil AP MANA attacks**, and much more. For more information about the moving parts that make up NetHunter, check out our [NetHunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components) page. NetHunter is an open-source project developed by [Offensive Security](https://www.offensive-security.com) and the community.
 
 ## 1.0 Supported Devices and ROMs
 The following table lays out NetHunter supported hardware as well as the corresponding ROM or AOSP versions for which NetHunter is built:
@@ -57,7 +57,7 @@ Alternatively, if you would like to preform the unlocking, flashing, and rooting
 * [**HID Attacks**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-HID-Attacks) - Various HID attacks, Teensy style.
 * [**DuckHunter HID**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-DuckHunter) - Rubber Ducky style HID attacks
 * [**BadUSB MITM Attack**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-BadUSB) - Nuff said.
-* [**Mana Wireless Toolkit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Mana-Wireless) - Setup a malicious Access Point at the click of a button.
+* [**MANA Wireless Toolkit**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-Mana-Wireless) - Setup a malicious Access Point at the click of a button.
 * [**MITM Framework**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MITMf) - Inject binary backdoors into downloaded executables on the fly.
 * [**NMap Scan**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-NMAP) - Quick Nmap scanner interface.
 * [**Metasploit Payload Generator**](https://github.com/offensive-security/kali-nethunter/wiki/NetHunter-MPG) - Generating Metasploit payloads on the fly.
