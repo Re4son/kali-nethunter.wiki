@@ -27,7 +27,11 @@ Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image
 Those of you who want to build a NetHunter image from our GitHub repository may do so using our Python build scripts.  Check out our [Building NetHunter](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter) page for more information.
 
 ## 4.0 Installing NetHunter on your Android
-Now that you've either downloaded a NetHunter image or built one yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes **unlocking** your device, updating it to stock AOSP (or CM in the case of OPO), and then **rooting** it. Once rooted, all that remains is to flash the NetHunter image zip file onto your Android device.
+Now that you've either downloaded a NetHunter image or built one yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes:
+
+  - **unlocking** your device and **updating it to stock** AOSP or CM in the case of OPO. (Check point [1.0](#10-supported-devices-and-roms) for supported roms)
+  - Then **root** the device and **install TWRP** custom recovery.
+  - Once rooted, all that remains is to flash the NetHunter image zip file onto your Android device.
 
 ### 4.1 Installing from Linux / OSX
 
