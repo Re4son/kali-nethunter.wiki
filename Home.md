@@ -91,4 +91,4 @@ If you're interested in porting NetHunter to other Android devices, check the fo
 
 ## NetHunter App:
 
-1. The NetHunter App can be found [here](https://github.com/offensive-security/kali-nethunter/blob/master/flash/data/app/nethunter.apk)
+1. The NetHunter App can be found [here](https://images.offensive-security.com/latest.apk)
