@@ -3,18 +3,24 @@
 The Kali NetHunter is an Android ROM overlay that includes a robust **Mobile Penetration Testing Platform**. The overlay includes a custom kernel, a Kali Linux chroot, and an accompanying Android application, which allows for easier interaction with various security tools and attacks. Beyond the [penetration testing tools](http://tools.kali.org) arsenal within Kali Linux, NetHunter also supports several additional classes, such as **HID Keyboard Attacks**, **BadUSB attacks**, **Evil AP MANA attacks**, and much more. For more information about the moving parts that make up NetHunter, check out our [NetHunter Components](https://github.com/offensive-security/kali-nethunter/wiki/Nethunter-Components) page. NetHunter is an open-source project developed by [Offensive Security](https://www.offensive-security.com) and the community.
 
 ## 1.0 Supported Devices and ROMs
-The following table lays out NetHunter supported hardware as well as the corresponding ROM or AOSP versions for which NetHunter is built:
+The following table lays out NetHunter supported hardware as well as the corresponding ROM or Android versions for which NetHunter is built:
 
-| Device        | AOSP Version  	|Notes		|
-| ------------- |:---------:		|---------------|
-| Nexus 4 (mako)| **5.1.1**		|	|
-| Nexus 5 (hammerhead)| **5.1.1** or **6.0.1**	|	|
-| Nexus 6 (shamu)| **5.1.1** or **6.0.1**		|	|
-| Nexus 7 2012 (nakasi)| **5.1.1** 	|	|
-| Nexus 7 2013 (razor)| **5.1.1** or **6.0.1**	|	|
-| Nexus 9 (volantis)| **5.1.1** or **6.0.1**	|	|
-| Nexus 10 (mantaray)| **5.1.1**	|	|
-| OnePlus One (bacon)| **CM 12.1**		|Our preferred device	|
+| Device                 | Android Version         | Notes                             |
+|------------------------|:-----------------------:|-----------------------------------|
+| Nexus 4 (mako)         | **5.1.1** <br> **CM 12.1** or **13.0** |                    |
+| Nexus 5 (hammerhead)   | **5.1.1** or **6.0.1** <br> **CM 12.1** or **13.0** |       |
+| Nexus 5x (bullhead)    | **6.0.1**               |                                   |
+| Nexus 6 (shamu)        | **5.1.1** or **6.0.1**  |                                   |
+| Nexus 6P (angler)      | **6.0.1**               |                                   |
+| Nexus 7 2012 (grouper) | **5.1.1**               |                                   |
+| Nexus 7 2013 (flo)     | **5.1.1** or **6.0.1** <br> **CM 12.1** or **13.0** |       |
+| Nexus 9 (flounder)     | **5.1.1** or **6.0.1**  |                                   |
+| Nexus 10 (manta)       | **5.1.1**               |                                   |
+| OnePlus One (oneplus1) | **CM 12.1** or **13.0** | Our preferred device              |
+| OnePlus Two (oneplus2) | **CM 12.1** or **13.0** |                                   |
+| OnePlus X (oneplusx)   | **CM 12.1** or **13.0** |                                   |
+| Galaxy Note 3 (hlte)   | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
+| Galaxy S5 (klte)       | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
 
 ## 2.0 Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page located at the following URL:
@@ -25,17 +31,18 @@ Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image
 
 ## 3.0 Building NetHunter
 Those of you who want to build a NetHunter image from our GitHub repository may do so using our Python build scripts.  Check out our [Building NetHunter](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter) page for more information.
+You can find additional instructions on using the NetHunter installer builder or adding your own device in the [README](https://github.com/offensive-security/kali-nethunter/blob/master/nethunter-installer/README.md) located in the [nethunter-installer](https://github.com/offensive-security/kali-nethunter/blob/master/nethunter-installer) git directory.
 
-## 4.0 Installing NetHunter on your Android
+## 4.0 Installing NetHunter on top of Android
 Now that you've either downloaded a NetHunter image or built one yourself, the next steps are to prepare your Android device and then install the image. "Preparing your Android device" includes:
 
   - **unlocking** your device and **updating it to stock** AOSP or CM in the case of OPO. (Check point [1.0](#10-supported-devices-and-roms) for supported roms)
-  - Then **root** the device and **install TWRP** custom recovery.
-  - Once rooted, all that remains is to flash the NetHunter image zip file onto your Android device.
+  - **installing [Team Win Recovery Project](https://twrp.me/)** as a custom recovery.
+  - Once you have a custom recovery, all that remains is to flash the NetHunter installer zip file onto your Android device.
 
 ### 4.1 Installing from Linux / OSX
 
-Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/offensive-security/nethunter-LRT) by @jmingov.
+Our preferred method for installing NetHunter on our devices using Linux or OSX involves using the [NetHunter Linux Root Toolkit](https://github.com/offensive-security/nethunter-LRT) by [@jmingov](https://github.com/jmingov).
 
 ### 4.2 Installing from Windows
 
@@ -77,18 +84,19 @@ Alternatively, if you would like to preform the unlocking, flashing, and rooting
 
 ## 7.0 Porting NetHunter to New Devices:
 
-If you're interested in porting NetHunter to other Android devices, check the following links. If your port works, make sure to tell us about it so we can include these kernels in our releases!
+If you're interested in porting NetHunter to other Android devices, check out the following links. If your port works, make sure to tell us about it so we can include these kernels in our releases!
 
 1. [Getting Started](https://github.com/offensive-security/kali-nethunter/wiki/Porting-Nethunter)
 2. [Modifying a Kernel](https://github.com/offensive-security/kali-nethunter/wiki/Modifying-the-Kernel)
-3. [Building a Device Script](https://github.com/offensive-security/kali-nethunter/wiki/Building-a-new-Device-File)
+3. [Adding Your Device](https://github.com/offensive-security/kali-nethunter/blob/master/nethunter-installer/README.md)
 
 ## 8.0 Known Working Hardware:
 
 1. [Wireless Cards](https://github.com/offensive-security/kali-nethunter/wiki/Wireless-Cards)
-2. SDR - RTL-SDR
+2. SDR - RTL-SDR (based on RTL2832U)
 3. [Bluetooth](https://github.com/offensive-security/kali-nethunter/wiki/Bluetooth)
 
 ## NetHunter App:
 
 1. The NetHunter App can be found [here](https://images.offensive-security.com/latest.apk)
+2. The source code for building the NetHunter App can be found on GitHub [here](https://github.com/offensive-security/nethunter-app/)
