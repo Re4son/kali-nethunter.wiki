@@ -3,7 +3,7 @@
 * [Downloading NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#20-downloading-nethunter)
 * [Building NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#30-building-nethunter)
 * [Installing NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#40-installing-nethunter-on-your-android)
-* [Post installation setup](https://github.com/offensive-security/kali-nethunter/wiki#50-post-installation-setup)
+* [Post Installation Setup](https://github.com/offensive-security/kali-nethunter/wiki#50-post-installation-setup)
 * [Kali NetHunter Attacks](https://github.com/offensive-security/kali-nethunter/wiki#60-kali-nethunter-attacks-and-features)
 * [Porting NetHunter](https://github.com/offensive-security/kali-nethunter/wiki#70-porting-nethunter-to-new-devices)
 * [Known Working Hardware](https://github.com/offensive-security/kali-nethunter/wiki#80-known-working-hardware)
