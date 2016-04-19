@@ -13,7 +13,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Nexus 6 (shamu)        | **5.1.1** or **6.0.1**  |                                   |
 | Nexus 6P (angler)      | **6.0.1**               |                                   |
 | Nexus 7 2012 (grouper) | **5.1.1**               |                                   |
-| Nexus 7 2013 (flo)     | **5.1.1** or **6.0.1** <br> **CM 12.1** or **13.0** |       |
+| Nexus 7 2013 (flo)     | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
 | Nexus 9 (flounder)     | **5.1.1** or **6.0.1**  |                                   |
 | Nexus 10 (manta)       | **5.1.1**               |                                   |
 | OnePlus One (oneplus1) | **CM 12.1** or **13.0** | Our preferred device              |
