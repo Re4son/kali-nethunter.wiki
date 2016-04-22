@@ -18,7 +18,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Nexus 10 (manta)       | **5.1.1**               |                                   |
 | OnePlus One (oneplus1) | **CM 12.1** or **13.0** | Our preferred device              |
 | OnePlus Two (oneplus2) | **CM 12.1** or **13.0** |                                   |
-| OnePlus X (oneplusx)   | **CM 12.1** or **13.0** |                                   |
+| OnePlus X (oneplusx)   | **CM 13.0**             |                                   |
 | Galaxy Note 3 (hlte)   | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
 | Galaxy S5 (klte)       | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
 | SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |    |
