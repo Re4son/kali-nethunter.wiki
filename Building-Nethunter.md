@@ -4,32 +4,41 @@ Those of you who want to build a NetHunter image from our GitHub repository may 
 root@kali:~# git clone https://github.com/offensive-security/kali-nethunter
 root@kali:~# cd kali-nethunter/nethunter-installer
 ```
-The main build script is located in the **nethunter-installer** directory and can be used to build images for multiple devices and Android OS versions as shown below:
+Before you can build for a device, you will need to enter the **nethunter-installer** directory and run `./bootstrap.sh`.   This will ask you a few questions before downloading the devices folder.  
+
+The main build script is also located in the **nethunter-installer** directory and can be used to build images for multiple devices and Android OS versions as shown below:
 ```
 root@kali:~/kali-nethunter/nethunter-installer# python build.py -h
 usage: build.py [-h] [--device DEVICE] [--kitkat] [--lollipop] [--marshmallow]
-                [--forcedown] [--uninstaller] [--kernel] [--nokernel]
-                [--generic ARCH] [--rootfs SIZE] [--release VERSION]
+                [--nougat] [--forcedown] [--uninstaller] [--kernel]
+                [--nokernel] [--nosu] [--generic ARCH] [--rootfs SIZE]
+                [--release VERSION]
 
 Kali NetHunter recovery flashable zip builder
 
 optional arguments:
   -h, --help            show this help message and exit
   --device DEVICE, -d DEVICE
-                        Allowed device names: manta flounder flocm flo
-                        groupercm grouper angler shamu bullhead hammerheadmon
-                        hammerheadcm hammerhead makocm mako oneplusx
-                        oneplus2cm oneplus2 oneplus1 hlteeur hltecan hltespr
-                        hltekor hltedcm hltekdi hlteeur-touchwiz hltecan-
-                        touchwiz hltespr-touchwiz hltekor-touchwiz hltedcm-
-                        touchwiz hltekdi-touchwiz klte kltedv kltekdi kltespr
+                        Allowed device names: htc_pmewl manta flounder flocm
+                        flo grouper angler shamu shamucm bullhead
+                        hammerheadmon hammerheadcm hammerhead makocm mako
+                        shieldtablet oneplusxcm oneplus2cm oneplus2 oneplus3
+                        oneplus1 h830 h850 hlteeur hltecan hltespr hltekor
+                        hlteeur-touchwiz hltecan-touchwiz hltespr-touchwiz
+                        hltekor-touchwiz hltedcm-touchwiz hltekdi-touchwiz
+                        jfltexx klte kltekdi kltespr kltevzw kltechn klte-
+                        touchwiz klteduos-touchwiz kltespr-touchwiz klteusc-
+                        touchwiz kltevzw-touchwiz klteskt-touchwiz kltekdi-
+                        touchwiz cancrocm a5ulte a5ulte-touchwiz
   --kitkat, -kk         Android 4.4.4
   --lollipop, -l        Android 5
   --marshmallow, -m     Android 6
+  --nougat, -n          Android 7
   --forcedown, -f       Force redownloading
   --uninstaller, -u     Create an uninstaller
   --kernel, -k          Build kernel installer only
   --nokernel, -nk       Build without the kernel installer
+  --nosu, -ns           Build without SuperSU installer
   --generic ARCH, -g ARCH
                         Build a generic installer (modify ramdisk only)
   --rootfs SIZE, -fs SIZE
