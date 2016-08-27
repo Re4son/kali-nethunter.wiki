@@ -11,6 +11,10 @@ You also need a device with an unlocked bootloader, for flashing the kernel, and
 -------------
 Let's assume that you've already followed the directions on the [main GitHub page](https://github.com/offensive-security/kali-nethunter#building-from-sources). You have all the dependencies met and you are ready to go.  The first thing we want to do is build a test kernel.
 
+## Kernel Version
+
+If your device is older, please check to make sure your kernel version is 3.4+ and above.  With the switch to kali rolling we are starting to see errors inside chroot where the kernel is not able to support loading Kali.
+
 ## Finding Kernel Sources
 
 One of the reasons why Nexus was chosen is because all kernel sources are made available through [Google's own website](https://android.googlesource.com).  Finding sources can be easy or difficult depending on the manufacturer.  A good resource is usually the [XDA forums](http://forum.xda-developers.com/) as someone else has probably already built a working kernel and they must provide the sources under GPL.  Most kernel development pages on XDA must provide a link to their sources.
