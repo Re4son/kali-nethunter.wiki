@@ -5,23 +5,24 @@ The Kali NetHunter is an Android ROM overlay that includes a robust **Mobile Pen
 ## 1.0 Supported Devices and ROMs
 The following table lays out NetHunter supported hardware as well as the corresponding ROM or Android versions for which NetHunter is built:
 
-| Device                 | Android Version         | Notes                             |
-|------------------------|:-----------------------:|-----------------------------------|
-| Nexus 4 (mako)         | **5.1.1** <br> **CM 13.0** |                                |
-| Nexus 5 (hammerhead)   | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
-| Nexus 5x (bullhead)    | **6.0.1**               |                                   |
-| Nexus 6 (shamu)        | **5.1.1** or **6.0.1**  |                                   |
-| Nexus 6P (angler)      | **6.0.1**               |                                   |
-| Nexus 7 2012 (grouper) | **5.1.1**               |                                   |
-| Nexus 7 2013 (flo)     | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
-| Nexus 9 (flounder)     | **5.1.1** or **6.0.1**  |                                   |
-| Nexus 10 (manta)       | **5.1.1**               |                                   |
-| OnePlus One (oneplus1) | **CM 12.1** or **13.0** | Our preferred device              |
-| OnePlus Two (oneplus2) | **CM 12.1** or **13.0** |                                   |
-| OnePlus X (oneplusx)   | **CM 13.0**             |                                   |
-| LG G5 (h830, h850)     | **6.0.1**               |                                   |
-| Galaxy Note 3 (hlte)   | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
-| Galaxy S5 (klte)       | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
+| Device                   | Android Version         | Notes                             |
+|--------------------------|:-----------------------:|-----------------------------------|
+| Nexus 4 (mako)           | **5.1.1** <br> **CM 13.0** |                                |
+| Nexus 5 (hammerhead)     | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
+| Nexus 5x (bullhead)      | **6.0.1**               |                                   |
+| Nexus 6 (shamu)          | **5.1.1** or **6.0.1**  |                                   |
+| Nexus 6P (angler)        | **6.0.1**               |                                   |
+| Nexus 7 2012 (grouper)   | **5.1.1**               |                                   |
+| Nexus 7 2013 (flo)       | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
+| Nexus 9 (flounder)       | **5.1.1** or **6.0.1**  |                                   |
+| Nexus 10 (manta)         | **5.1.1**               |                                   |
+| OnePlus One (oneplus1)   | **CM 12.1** or **13.0** | Our preferred device              |
+| OnePlus Two (oneplus2)   | **CM 12.1** or **13.0** |                                   |
+| OnePlus X (oneplusx)     | **CM 13.0**             |                                   |
+| LG G5 (h830, h850)       | **6.0.1**               |                                   |
+| Galaxy Note 3 (hlte)     | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
+| Galaxy Note 7 (gracelte) | **GraceUI 6.0.1**       | Best performing device <br> **Warning: Exynos models only!** |
+| Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
 | SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |    |
 
 ## 2.0 Downloading NetHunter
