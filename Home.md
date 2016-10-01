@@ -23,7 +23,9 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Galaxy Note 3 (hlte)     | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
 | Galaxy Note 7 (gracelte) | **GraceUI 6.0.1**       | Best performing device <br> **Warning: Exynos models only!** |
 | Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
-| SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |    |
+| Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
+| Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
+| SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |      |
 
 ## 2.0 Downloading NetHunter
 NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page located at the following URL:
