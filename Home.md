@@ -29,11 +29,19 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |      |
 
 ## 2.0 Downloading NetHunter
-NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page located at the following URL:
+Official release NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page located at the following URL:
 
 * https://www.offensive-security.com/kali-linux-nethunter-download
 
 Once the zip file has downloaded, verify the SHA1 sum of the NetHunter zip image against the values on the Offensive Security NetHunter download page. If the SHA1 sums do not match, do not attempt to continue with the installation procedure.
+
+If you would like to try more up to date images (possibly unstable), you can find nightly releases at the following URL:
+
+* https://build.nethunter.com/nightly
+
+The SHA256 sums for each file can be found in the SHA256SUMS file at the top of every download page. You may also enable zip signature verification before flashing and TWRP will verify the entire zip for you before installing.
+
+For a fresh install, you will need a **nethunter-generic-[arch]-kalifs-*.zip** as well as a **kernel-nethunter-[device]-[os]-*.zip**. The kernel should be flashed last. The **update-nethunter-generic-[arch]-*.zip** files are for updating your installation or if you wish to download the Kali rootfs inside the NetHunter app instead.
 
 ## 3.0 Building NetHunter
 Those of you who want to build a NetHunter image from our GitHub repository may do so using our Python build scripts.  Check out our [Building NetHunter](https://github.com/offensive-security/kali-nethunter/wiki/Building-Nethunter) page for more information.
