@@ -24,7 +24,8 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
 | Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
 | HTC 10 (htc_pmewl)       | **6.0.1**               |                                   |
-| Xperia ZR (dogo, yuga)   | **6.0.1**               |                                   |
+| Sony Xperia ZR (dogo)    | **6.0.1**               |                                   |
+| Sony Xperia Z (yuga)     | **6.0.1**               |                                   |
 | SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |      |
 
 ## 2.0 Downloading NetHunter
