@@ -23,6 +23,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
 | Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
 | Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
+| LG V20 T-Mobile (h918)   | **7.0.0**               | **Warning: Requires exploit on v10d firmware to unlock flashing!** |
 | HTC One M7 GPE (onem7gpe)| **5.1.1**               | Google Play Edition               |
 | HTC 10 (htc_pmewl)       | **6.0.1**               |                                   |
 | Sony Xperia ZR (dogo)    | **6.0.1**               |                                   |
