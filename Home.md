@@ -19,12 +19,12 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | OnePlus Two (oneplus2)   | **CM 12.1** or **13.0** |                                   |
 | OnePlus X (oneplusx)     | **CM 13.0**             |                                   |
 | Galaxy Note 3 (hlte)     | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
-| Galaxy Note 7 (gracelte) | **GraceUI 6.0.1**       | Best performing device <br> **Warning: Exynos models only!** |
+| Galaxy Note 7 (gracelte) | **GraceUI 6.0.1**       | **Warning**: Exynos models only & likes to catch fire! |
 | Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
-| Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
-| Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning: Exynos models only!**  |
-| LG V20 T-Mobile (h918)   | **7.0.0**               | **Warning: Requires exploit on v10d firmware to unlock flashing!** |
-| LG V20 US Unlocked (us996)| **7.0.0**              | **Warning: US Cellular branded US996 _not_ unlocked** |
+| Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
+| Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
+| LG V20 T-Mobile (h918)   | **7.0.0**               | **Warning**: Requires exploit on v10d firmware to unlock flashing!** |
+| LG V20 US Unlocked (us996)| **7.0.0**              | **Warning**: US Cellular branded US996 is _not_ unlocked! |
 | HTC One M7 GPE (onem7gpe)| **5.1.1**               | Google Play Edition               |
 | HTC 10 (htc_pmewl)       | **6.0.1**               |                                   |
 | Sony Xperia ZR (dogo)    | **6.0.1**               |                                   |
