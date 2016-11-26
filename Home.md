@@ -8,7 +8,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Device                   | Android Version         | Notes                             |
 |--------------------------|:-----------------------:|-----------------------------------|
 | Nexus 4 (mako)           | **5.1.1** <br> **CM 13.0** |                                |
-| Nexus 5 (hammerhead)     | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
+| Nexus 5 (hammerhead)     | **5.1.1** or **6.0.1** <br> **CM 13.0** or **CM 14.1** |    |
 | Nexus 5x (bullhead)      | **6.0.1**               |                                   |
 | Nexus 6 (shamu)          | **5.1.1** or **6.0.1**  |                                   |
 | Nexus 6P (angler)        | **6.0.1**               |                                   |
@@ -16,13 +16,17 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Nexus 9 (flounder)       | **5.1.1** or **6.0.1**  |                                   |
 | Nexus 10 (manta)         | **5.1.1**               |                                   |
 | OnePlus One (oneplus1)   | **CM 12.1** or **13.0** | Our preferred device              |
-| OnePlus Two (oneplus2)   | **CM 12.1** or **13.0** |                                   |
+| OnePlus 2 (oneplus2)     | **CM 12.1** or **13.0** |                                   |
+| OnePlus 3 (oneplus3)     | **6.0.1**               |                                   |
+| OnePlus 3T (oneplus3t)   | **6.0.1**               |                                   |
 | OnePlus X (oneplusx)     | **CM 13.0**             |                                   |
 | Galaxy Note 3 (hlte)     | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
 | Galaxy Note 7 (gracelte) | **GraceUI 6.0.1**       | **Warning**: Exynos models only & likes to catch fire! |
 | Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
 | Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
 | Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
+| LG G5 T-Mobile (h830)    | **7.0.0**               |                                   |
+| LG G5 International (h850)| **7.0.0**              |                                   |
 | LG V20 T-Mobile (h918)   | **7.0.0**               | **Warning**: Requires exploit on v10d firmware to unlock flashing! |
 | LG V20 US Unlocked (us996)| **7.0.0**              | **Warning**: US Cellular branded US996 is __not__ unlocked! |
 | HTC One M7 GPE (onem7gpe)| **5.1.1**               | Google Play Edition               |
