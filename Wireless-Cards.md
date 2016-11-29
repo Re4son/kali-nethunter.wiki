@@ -22,7 +22,7 @@ Realtek
 **The following devices are confirmed to be working with a NetHunter build:**
 * TP-Link TL-WN722N
 * TP-Link TL-WN822N v1 - v3
-* Alfa Networks AWUS036NEH
+* Alfa Networks AWUS036NEH (recommended by @jcadduono)
 * Alfa Networks AWUS036NHA
 * Alfa Networks AWUSO36NH
 * Panda PAU05 Nano
