@@ -34,6 +34,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Sony Xperia ZR (dogo)    | **6.0.1**               |                                   |
 | Sony Xperia Z (yuga)     | **6.0.1**               |                                   |
 | SHIELD tablet (shieldtablet) <br> SHIELD tablet K1 | **6.0.1** <br> **CM 13.0** |      |
+| ZTE Axon 7 (a2017u)      | **6.0.1**               | [@jcadduono](https://github.com/jcadduono)'s preferred device |
 
 ## 2.0 Downloading NetHunter
 Official release NetHunter images for your specific supported device can be download from the Offensive Security NetHunter project page located at the following URL:
