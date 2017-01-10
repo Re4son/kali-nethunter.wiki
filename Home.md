@@ -11,7 +11,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | Nexus 5 (hammerhead)     | **5.1.1** or **6.0.1** <br> **CM 13.0** or **CM 14.1** |    |
 | Nexus 5x (bullhead)      | **6.0.1**               |                                   |
 | Nexus 6 (shamu)          | **5.1.1** or **6.0.1**  |                                   |
-| Nexus 6P (angler)        | **6.0.1**               |                                   |
+| Nexus 6P (angler)        | **6.0.1** or **7.1.1**  |                                   |
 | Nexus 7 2013 (flo)       | **5.1.1** or **6.0.1** <br> **CM 13.0** |                   |
 | Nexus 9 (flounder)       | **5.1.1** or **6.0.1**  |                                   |
 | Nexus 10 (manta)         | **5.1.1**               |                                   |
@@ -21,7 +21,6 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | OnePlus 3T (oneplus3t)   | **6.0.1**               |                                   |
 | OnePlus X (oneplusx)     | **CM 13.0**             |                                   |
 | Galaxy Note 3 (hlte)     | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
-| Galaxy Note 7 (gracelte) | **GraceUI 6.0.1**       | **Warning**: Exynos models only & likes to catch fire! |
 | Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
 | Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
 | Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
