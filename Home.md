@@ -20,7 +20,7 @@ The following table lays out NetHunter supported hardware as well as the corresp
 | OnePlus 3 & 3T (oneplus3)| **6.0.1** or **7.0.0**  | Unified build in 7.0.0 (OxygenOS) |
 | OnePlus X (oneplusx)     | **CM 13.0**             |                                   |
 | Galaxy Note 3 (hlte)     | **CM 12.1** or **13.0** <br> **TouchWiz 5.0** |             |
-| Galaxy S5 (klte)         | **CM 12.1** or **13.0** <br> **TouchWiz 5.1** or **6.0** |  |
+| Galaxy S5 (klte)         | **LineageOS 14.1** <br> **TouchWiz 5.1** or **6.0** |  |
 | Galaxy S7 (herolte)      | **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
 | Galaxy S7 edge (hero2lte)| **TouchWiz 6.0.1**      | **Warning**: Exynos models only!  |
 | LG G5 T-Mobile (h830)    | **7.0.0**               |                                   |
